@@ -1,5 +1,9 @@
 # Native Frostbite formats
 
+## Frostbite Version Information
+
+[Frostbite Game Versions](versions.md)
+
 ## Windows games
 
 - [Frostbite 2.0 (Battlefield 3)](Frostbite2_0/index.md)
