@@ -2,6 +2,7 @@
 
 [Native Frostbite formats](index.md)
 
+- [Frostbite game versions](versions.md)
 - [Frostbite 2.0 (Battlefield 3)](Frostbite2_0/index.md)
   - [Content archives](Frostbite2_0/content.md)
   - [Bundles](Frostbite2_0/bundles.md)
