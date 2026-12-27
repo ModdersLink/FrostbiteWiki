@@ -17,7 +17,7 @@ This is based on game data, not speculation like incorrect listings on Wikipedia
 | Army of Two: The Devil's Cartel | 2.0 | TODO | PS3, X360 | 26 March 2013 |
 | Battlefield: 4 | 2013.2 | Warsaw | PC, PS3, X360, PS4, XOne | 29 October 2013 |
 | Need for Speed: Rivals | 2013.2 | Jupiter | PC, PS3, X360, PS4, XOne | 15 November 2013 |
-| Plants vs. Zombies: Garden Warfare | 2013.2 | PVZGW | PC, PS3, PS4, X360, XOne | 25 Febuary 2014 |
+| Plants vs. Zombies: Garden Warfare | 2013.2 | PVZGW | PC, PS3, PS4, X360, XOne | 25 February 2014 |
 | Dragon Age: Inquisition | 2014.1 | DAI | PC, PS3, X360, PS4, XOne | 18 November 2014 |
 | Battlefield: Hardline | 2013.2 | Havana | PC, PS3, X360, PS4, XOne | 21 March 2015 |
 | Rory McIlroy PGA Tour | TODO | TODO | PS4, XOne | 14 July 2015 |
@@ -59,20 +59,20 @@ This is based on game data, not speculation like incorrect listings on Wikipedia
 | NHL 24 | TODO | TODO | PS4, XOne, PS5, XSeries | 6 October 2023 |
 | EA Sports UFC 5 | TODO | TODO | PS5, XSeries | 27 October 2023 |
 | EA Sports College Football 25 | TODO | TODO | PS5, XSeries | 19 July 2024 |
-| Madden NFL 25 | TODO | TODO | PC, PS4, XOne, PS5, XSeries | 16 August 2024 |
-| EA Sports FC 25 | TODO | TODO | PC, PS4, XOne, PS5, XSeries, NS, Luna | 27 September 2024 |
+| Madden NFL 25 | TODO | Madden | PC, PS4, XOne, PS5, XSeries | 16 August 2024 |
+| EA Sports FC 25 | TODO | FIFAGame | PC, PS4, XOne, PS5, XSeries, NS, Luna | 27 September 2024 |
 | NHL 25 | TODO | TODO | PS5, XSeries | 4 October 2024 |
 | Dragon Age: The Veilguard | 2021-2.3 (new) | Morrison | PC, PS5, XSeries | 31 October 2024 |
 | EA Sports College Football 26 | TODO | TODO | PS5, XSeries | 10 July 2025 |
-| Madden NFL 26 | TODO | TODO | PC, PS5, XSeries, NS2 | 14 August 2025 |
+| Madden NFL 26 | TODO | Madden | PC, PS5, XSeries, NS2 | 14 August 2025 |
 | NHL 26 | TODO | TODO | PS5, XSeries | 12 September 2025 |
-| skate. | TODO | TODO | PC, PS4, XOne, PS5, XSeries | 15 September 2025 |
-| EA Sports FC 26 | TODO | TODO | PC, PS4, XOne, PS5, XSeries, NS, NS2, Luna | 26 September 2025 |
-| Battlefield: 6 | TODO | TODO | PC, PS5, XSeries | 10 October 2025 |
-| EA Sports College Football 27 | TODO | TODO | PC, PS5, XSeries | 9 July 2026 |
+| skate. | TODO | Dingo | PC, PS4, XOne, PS5, XSeries | 15 September 2025 |
+| EA Sports FC 26 | TODO | FIFAGame | PC, PS4, XOne, PS5, XSeries, NS, NS2, Luna | 26 September 2025 |
+| Battlefield: 6 | TODO | BattlefieldGame | PC, PS5, XSeries | 10 October 2025 |
+| EA Sports College Football 27 | TODO | CollegeFB | PC, PS5, XSeries | 9 July 2026 |
 | EA Sports College Football Mobile | TODO | TODO | iOS, Android | 9 July 2026 |
-| Madden NFL 27 | TODO | TODO | PC, PS5, XSeries, NS2 | 13 August 2026 |
+| Madden NFL 27 | TODO | Madden | PC, PS5, XSeries, NS2 | 13 August 2026 |
 | NHL 27 | TODO | TODO | PS5, XSeries | 11 September 2026 |
-| EA Sports FC 27 | TODO | TODO | PC, PS4, XOne, PS5, XSeries, NS, NS2 | 25 September 2026 |
+| EA Sports FC 27 | TODO | FIFAGame | PC, PS4, XOne, PS5, XSeries, NS, NS2 | 25 September 2026 |
 | Command & Conquer (2013) | TODO | TODO | PC | Cancelled |
 | Shadow Realms | TODO | TODO | PC | Cancelled |
