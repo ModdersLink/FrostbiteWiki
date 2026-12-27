@@ -74,5 +74,5 @@ This is based on game data, not speculation like incorrect listings on Wikipedia
 | Madden NFL 27 | TODO | Madden | PC, PS5, XSeries, NS2 | 13 August 2026 |
 | NHL 27 | TODO | TODO | PS5, XSeries | 11 September 2026 |
 | EA Sports FC 27 | TODO | FIFAGame | PC, PS4, XOne, PS5, XSeries, NS, NS2 | 25 September 2026 |
-| Command & Conquer (2013) | TODO | TODO | PC | Cancelled |
+| Command & Conquer (2013) | 2.0 | CNC | PC | Cancelled |
 | Shadow Realms | TODO | TODO | PC | Cancelled |
