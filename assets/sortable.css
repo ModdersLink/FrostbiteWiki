@@ -1,0 +1,31 @@
+.sortable th button {
+    all: unset;
+    cursor: pointer;
+}
+
+.sortable th button:focus-visible {
+    outline: 2px solid var(--links);
+    outline-offset: 2px;
+}
+
+.sortable th button::after {
+    content: "↕";
+    margin-inline-start: 0.4em;
+    opacity: 0.4;
+}
+
+.sortable th[aria-sort="ascending"] button::after {
+    content: "↑";
+    opacity: 1;
+}
+
+.sortable th[aria-sort="descending"] button::after {
+    content: "↓";
+    opacity: 1;
+}
+
+/* All columns fit next to the sidebar this way */
+.sortable th,
+.sortable td {
+    padding: 3px 8px;
+}

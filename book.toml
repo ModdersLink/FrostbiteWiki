@@ -4,3 +4,5 @@ title = "Frostbite Wiki"
 [output.html]
 git-repository-url = "https://github.com/ModdersLink/FrostbiteWiki"
 edit-url-template = "https://github.com/ModdersLink/FrostbiteWiki/edit/master/{path}"
+additional-css = ["assets/sortable.css"]
+additional-js = ["assets/sortable.js"]
