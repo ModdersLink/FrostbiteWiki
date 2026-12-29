@@ -18,7 +18,7 @@ Click a column title to sort by it. A third click brings back the original order
 | Medal of Honor (MP) | 1.5 | TODO | TODO | PC, PS3, X360 | 12 October 2010 |
 | Battlefield: Bad Company 2 Vietnam | 1.5 | TODO | TODO | PC, PS3, X360 | 18 December 2010 |
 | Battlefield: 3 | 2.0 | TODO | Venice | PC, PS3, X360 | 25 October 2011 |
-| Need for Speed: The Run | 2.0 | TODO | NFS12 | PC, PS3, X360 | 15 November 2011 |
+| Need for Speed: The Run | 2.0 | 696601 | NFS12 | PC, PS3, X360 | 15 November 2011 |
 | Medal of Honor: Warfighter | 2.0 | TODO | MOHW | PC, PS3, X360 | 23 October 2012 |
 | Army of Two: The Devil's Cartel | 2.0 | 893993 | AO4 | PS3, X360 | 26 March 2013 |
 | Battlefield: 4 | 2013.2 | 1235684 | Warsaw | PC, PS3, X360, PS4, XOne | 29 October 2013 |
