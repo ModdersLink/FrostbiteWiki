@@ -11,7 +11,7 @@
     };
 
     // These always go to the end, there is nothing to compare
-    const isUnknown = (text) => text === "" || text === "TODO" || text === "Cancelled";
+    const isUnknown = (text) => text === "" || text === "TODO" || text === "Not set" || text === "Cancelled";
 
     const compare = (a, b, direction) => {
         if (isUnknown(a) || isUnknown(b))
